@@ -1,5 +1,3 @@
-# Minecraft-partyinviter-mod
-Client-side Fabric mod for Minecraft 1.21.11 that sends /party invite to every player on the server with a configurable delay.
 # Party Inviter
 
 A small client-side Fabric mod for Minecraft 1.21.11 that invites every player on the server to your party with one command.
