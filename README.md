@@ -34,7 +34,3 @@ The jar will be in `build/libs/`.
 
 - Very short delays may get you kicked for command spam on some servers. Increase the delay if that happens.
 - Check your server's rules before using automation.
-
-## License
-
-MIT
